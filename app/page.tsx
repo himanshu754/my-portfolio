@@ -4,10 +4,8 @@ import path from "path"
 import fs from "fs"
 
 async function getData() {
-  const filePath = path.join(process.cwd(), "data.json")
-  console.log(filePath)
+  const filePath = path.join(process.cwd(),"public", "data.json")
   const json = fs.readFileSync(filePath, "utf-8")
-  console.log(json)
   return JSON.parse(json)
 }
 
