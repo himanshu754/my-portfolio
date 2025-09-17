@@ -1,0 +1,160 @@
+{
+  "main": {
+    "name": "Himanshu Mishra",
+    "shortDesc": "Software Engineer with 3 years of experience in backend development, APIs, and cloud platforms (Azure, AWS). Skilled in Node.js, Python, PostgreSQL, React, and Redis. Quick learner who adapts rapidly to new technologies and delivers production-ready, scalable solutions.",
+    "titles": [
+      "Backend Development",
+      "Cloud Platforms",
+      "API Engineering"
+    ],
+    "heroImage": "https://img.freepik.com/free-psd/3d-illustration-person-with-sunglasses_23-2149436188.jpg",
+    "techStackImages": [
+      "https://img.icons8.com/color/144/null/javascript--v1.png",
+      "https://img.icons8.com/color/144/null/typescript.png",
+      "https://img.icons8.com/color/144/null/python.png",
+      "https://img.icons8.com/color/144/null/postgreesql.png",
+      "https://img.icons8.com/color/144/null/redis.png",
+      "https://img.icons8.com/color/144/null/amazon-web-services.png",
+      "https://img.icons8.com/color/144/null/azure-1.png",
+      "https://img.icons8.com/color/144/null/react-native.png",
+      "https://img.icons8.com/color/144/null/docker.png"
+    ]
+  },
+  "about": {
+    "aboutImage": "https://img.freepik.com/free-psd/3d-illustration-person-with-sunglasses_23-2149436188.jpg",
+    "aboutImageCaption": "< I build scalable systems 🚀/>",
+    "title": "Software Engineer",
+    "about": "I am a Software Engineer with 3 years of professional experience in backend development, APIs, and cloud platforms (Azure, AWS). Skilled in Node.js, Python, PostgreSQL, React, and Redis. I focus on designing and delivering scalable, production-ready systems and enjoy solving complex problems through efficient engineering solutions.",
+    "callUrl": "tel:+917080271223",
+    "resumeUrl": "mailto:hmishra8840@gmail.com"
+  },
+  "socials": [
+    {
+      "icon": "FaLinkedin",
+      "link": "https://www.linkedin.com/in/himanshu-mishra-1074bb18b"
+    },
+    {
+      "icon": "FaGithub",
+      "link": "https://github.com/himanshu754"
+    },
+    {
+      "icon": "FaLink",
+      "link": "https://leetcode.com/u/hmishra8840"
+    }
+  ],
+  "skills": [
+    { "name": "JavaScript", "image": "https://img.icons8.com/color/144/null/javascript--v1.png", "category": "Languages" },
+    { "name": "TypeScript", "image": "https://img.icons8.com/color/144/null/typescript.png", "category": "Languages" },
+    { "name": "Python", "image": "https://img.icons8.com/color/144/null/python.png", "category": "Languages" },
+
+    { "name": "Node.js", "image": "https://img.icons8.com/color/144/null/nodejs.png", "category": "Frameworks" },
+    { "name": "Express.js", "image": "https://img.icons8.com/color/144/null/express-js.png", "category": "Frameworks" },
+    { "name": "React", "image": "https://img.icons8.com/color/144/null/react-native.png", "category": "Frameworks" },
+    { "name": "Next.js", "image": "https://img.icons8.com/color/144/nextjs.png", "category": "Frameworks" },
+    { "name": "Serverless", "image": "https://img.icons8.com/color/144/null/cloud.png", "category": "Frameworks" },
+
+    { "name": "Jest", "image": "https://img.icons8.com/color/144/null/test-tube.png", "category": "Testing" },
+    { "name": "Pytest", "image": "https://img.icons8.com/color/144/python.png", "category": "Testing" },
+
+    { "name": "PostgreSQL", "image": "https://img.icons8.com/color/144/null/postgreesql.png", "category": "Databases" },
+    { "name": "MSSQL", "image": "https://img.icons8.com/color/144/null/microsoft-sql-server.png", "category": "Databases" },
+    { "name": "Snowflake", "image": "https://img.icons8.com/color/144/null/snowflake.png", "category": "Databases" },
+    { "name": "Redis", "image": "https://img.icons8.com/color/144/null/redis.png", "category": "Databases" },
+
+    { "name": "Azure", "image": "https://img.icons8.com/color/144/null/azure-1.png", "category": "Cloud/DevOps" },
+    { "name": "AWS", "image": "https://img.icons8.com/color/144/null/amazon-web-services.png", "category": "Cloud/DevOps" },
+    { "name": "Docker", "image": "https://img.icons8.com/color/144/null/docker.png", "category": "Cloud/DevOps" },
+    { "name": "CI/CD", "image": "https://img.icons8.com/color/144/devops.png", "category": "Cloud/DevOps" },
+    { "name": "Git", "image": "https://img.icons8.com/color/144/null/git.png", "category": "Cloud/DevOps" },
+
+    { "name": "REST APIs", "image": "https://img.icons8.com/color/144/null/api.png", "category": "APIs/Security" },
+    { "name": "Swagger", "image": "https://img.icons8.com/?size=100&id=rdKV2dee9wxd", "category": "APIs/Security" },
+    { "name": "Postman", "image": "https://img.icons8.com/dusk/128/null/postman-api.png", "category": "APIs/Security" },
+    { "name": "JWT", "image": "https://img.icons8.com/color/144/null/key.png", "category": "APIs/Security" },
+    { "name": "OAuth", "image": "https://img.icons8.com/color/144/null/lock-2.png", "category": "APIs/Security" },
+    { "name": "RBAC", "image": "https://img.icons8.com/?size=100&id=5mkJMrDfYBEI", "category": "APIs/Security" },
+    { "name": "Webhooks", "image": "https://img.icons8.com/color/144/null/webhook.png", "category": "APIs/Security" },
+    { "name": "WebSockets", "image": "https://img.icons8.com/color/144/chat.png", "category": "APIs/Security" },
+
+    { "name": "Microservices", "image": "https://img.icons8.com/color/144/services.png", "category": "Architecture" },
+    { "name": "Monoliths", "image": "https://img.icons8.com/color/144/null/stack.png", "category": "Architecture" },
+    { "name": "Caching", "image": "https://img.icons8.com/color/144/null/database.png", "category": "Architecture" },
+    { "name": "Load Balancing", "image": "https://img.icons8.com/color/144/network.png", "category": "Architecture" },
+
+    { "name": "JIRA", "image": "https://img.icons8.com/color/144/null/jira.png", "category": "Tools" },
+    { "name": "Notion", "image": "https://img.icons8.com/color/144/null/notion.png", "category": "Tools" },
+    { "name": "GitHub", "image": "https://img.icons8.com/material-outlined/96/null/github.png", "category": "Tools" }
+  ],
+  "projects": [
+    {
+      "name": "Project Title",
+      "techstack": "HTML5, CSS3, JavaScript, jQuery",
+      "category": "MERN Stack",
+      "image": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20210114225740/10-Best-Web-Development-Project-Ideas-For-Beginners-in-2021.png",
+      "links": {
+        "code": "",
+        "video": "",
+        "visit": ""
+      }
+    }
+  ],
+  "educations": [
+    {
+      "institute": "Shri Ramswaroop Memorial University",
+      "degree": "Bachelor of Science in Computer Science",
+      "duration": "2018 - 2022",
+      "desc": [
+        "Completed undergraduate studies in Computer Science.",
+        "Worked on academic projects covering Node.js, Python, MSSQL, and React.",
+        "Built a strong foundation in software engineering and cloud computing."
+      ]
+    }
+  ],
+  "experiences": [
+    {
+      "company": "Tranzita Systems",
+      "position": "Software Development Engineer - 1 (Intern)",
+      "duration": "Jan 2022 – Jun 2022",
+      "desc": [
+        "Contributed to a Proficy Dashboard for Procter & Gamble (South Africa) to display real-time manufacturing data via APIs.",
+        "Automated daily reporting with a custom email service generating dynamic, personalized templates.",
+        "Worked across the stack with Node.js, JavaScript, TypeScript, Python, MSSQL, React, and Azure."
+      ]
+    },
+    {
+      "company": "Tranzita Systems",
+      "position": "Software Development Engineer - 1",
+      "duration": "Jul 2022 – Oct 2023",
+      "desc": [
+        "Designed and deployed Branch Replenishment System for Procter & Gamble across 6+ states, integrating multiple external APIs.",
+        "Implemented secure login with MFA, OTP, and JWT authentication in Python, strengthening overall security.",
+        "Built Excel upload/download functionality with Azure Blob and chunk-based ingestion, reducing processing time by 50%.",
+        "Optimized dashboard API by 90% using HashMap logic; migrated legacy VBScript workflows to Python for maintainability.",
+        "Led on-site training sessions to transition staff from manual processes to automated workflows."
+      ]
+    },
+    {
+      "company": "Flecks Labs",
+      "position": "Software Engineer",
+      "duration": "Oct 2023 – Mar 2024",
+      "desc": [
+        "Accelerated Face Swap game performance from 3.0s to 0.9s using GPU acceleration and optimized pipelines; deployed on Facebook Gaming.",
+        "Engineered a real-time notification system for Facebook and Android games via FBASID and FCMToken.",
+        "Implemented puzzle game layering logic using grid-based architecture, enhancing responsiveness and user experience.",
+        "Optimized trending list generation with Redis, reducing latency by 75% compared to Azure Playfab.",
+        "Integrated In-App Purchases and Google AdMob in Unity, boosting monetization and engagement."
+      ]
+    },
+    {
+      "company": "Clinch Info Systems",
+      "position": "Software Engineer",
+      "duration": "Mar 2024 – Present",
+      "desc": [
+        "Contributed to MisterCMO.com, an ad-aggregation platform enabling users to create and publish campaigns across Google, Facebook, and Snapchat from a single dashboard.",
+        "Implemented social logins (Google, Facebook, Snapchat) with PostgreSQL, streamlining user onboarding by 40%.",
+        "Engineered scalable web scraping pipelines with BeautifulSoup, Pandas, and Scrapy, enabling structured data extraction from 1000+ sources.",
+        "Built a referral system with pyramid-style rewards; integrated messaging & payment APIs (Africa’s Talking, Lipa Payments), increasing user engagement by 25%."
+      ]
+    }
+  ]
+}
